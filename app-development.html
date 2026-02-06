@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>App Development | Technova IT Solutions</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    /* Service Page Specific Styles */
+    .service-hero {
+      min-height: 70vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #0052a3 0%, #003d7a 100%);
+      padding-top: 80px;
+      text-align: center;
+      color: white;
+    }
+
+    .service-hero h1 {
+      font-size: 3.5rem;
+      font-weight: 800;
+      margin-bottom: 20px;
+      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+    }
+
+    .service-hero p {
+      font-size: 1.3rem;
+      max-width: 600px;
+      margin: 0 auto 30px;
+      opacity: 0.95;
+    }
+
+    .service-content {
+      max-width: 1100px;
+      margin: 60px auto;
+      padding: 0 30px;
+    }
+
+    .service-intro {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+
+    .service-intro h2 {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+      color: #0052a3;
+    }
+
+    .service-intro p {
+      font-size: 1.1rem;
+      color: #555555;
+      max-width: 700px;
+      margin: 0 auto;
+      line-height: 1.8;
+    }
+
+    .features-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+      margin: 50px 0;
+    }
+
+    .feature-box {
+      background: #ffffff;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+      transition: all 0.3s ease;
+      border-left: 4px solid #0052a3;
+    }
+
+    .feature-box:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 30px rgba(0, 82, 163, 0.15);
+    }
+
+    .feature-box h3 {
+      font-size: 1.4rem;
+      margin-bottom: 15px;
+      color: #0052a3;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .feature-box i {
+      font-size: 1.8rem;
+    }
+
+    .feature-box p {
+      color: #555555;
+      line-height: 1.8;
+    }
+
+    .service-details {
+      background: #e6f0ff;
+      padding: 50px 40px;
+      border-radius: 12px;
+      margin: 60px 0;
+    }
+
+    .details-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+
+    .detail-item h4 {
+      color: #0052a3;
+      margin-bottom: 10px;
+      font-size: 1.2rem;
+    }
+
+    .detail-item p {
+      color: #555555;
+      font-size: 0.95rem;
+      line-height: 1.7;
+    }
+
+    .cta-button {
+      display: inline-block;
+      background: linear-gradient(135deg, #0052a3 0%, #003d7a 100%);
+      color: white;
+      padding: 14px 32px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: all 0.3s ease;
+      margin-top: 30px;
+    }
+
+    .cta-button:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 20px rgba(0, 82, 163, 0.3);
+    }
+
+    @media (max-width: 768px) {
+      .service-hero h1 {
+        font-size: 2.2rem;
+      }
+
+      .service-content {
+        padding: 0 15px;
+      }
+
+      .service-details {
+        padding: 30px 20px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <div class="nav-container">
+      <div class="logo">
+        <i class="fas fa-code"></i>
+        <span>Technova</span>
+      </div>
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="index.html#services" class="nav-link">Services</a>
+        <a href="aboutus.html" class="nav-link">About</a>
+        <a href="team.html" class="nav-link">Team</a>
+        <a href="blog.html" class="nav-link">Blog</a>
+        <a href="contactus.html" class="nav-link cta-nav">Contact</a>
+      </nav>
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Service Hero -->
+  <section class="service-hero">
+    <div>
+      <h1>Mobile App Development</h1>
+      <p>Custom mobile and web applications with seamless user experiences</p>
+    </div>
+  </section>
+
+  <!-- Service Content -->
+  <div class="service-content">
+    <!-- Introduction -->
+    <section class="service-intro">
+      <h2>Innovative Mobile Solutions</h2>
+      <p>We develop cutting-edge mobile applications for iOS, Android, and cross-platform solutions. Our apps are user-friendly, feature-rich, and built with the latest technologies to ensure optimal performance and user satisfaction.</p>
+    </section>
+
+    <!-- Key Features -->
+    <section class="features-list">
+      <div class="feature-box">
+        <h3><i class="fas fa-mobile-alt"></i> Native & Cross-Platform</h3>
+        <p>We build native iOS and Android apps as well as cross-platform solutions using React Native and Flutter for maximum reach.</p>
+      </div>
+
+      <div class="feature-box">
+        <h3><i class="fas fa-layer-group"></i> Intuitive UI/UX</h3>
+        <p>Beautiful, user-centric interfaces designed for engagement. Every interaction is thoughtfully crafted for optimal user experience.</p>
+      </div>
+
+      <div class="feature-box">
+        <h3><i class="fas fa-database"></i> Robust Backend</h3>
+        <p>Scalable backend infrastructure with secure APIs, real-time data synchronization, and cloud integration.</p>
+      </div>
+
+      <div class="feature-box">
+        <h3><i class="fas fa-shield-alt"></i> Security First</h3>
+        <p>Enterprise-grade security with data encryption, secure authentication, and compliance with industry standards.</p>
+      </div>
+
+      <div class="feature-box">
+        <h3><i class="fas fa-sync"></i> Regular Updates</h3>
+        <p>Continuous maintenance, bug fixes, and feature updates to keep your app competitive and secure.</p>
+      </div>
+
+      <div class="feature-box">
+        <h3><i class="fas fa-chart-bar"></i> Analytics & Insights</h3>
+        <p>Integrated analytics to track user behavior, engagement metrics, and gain valuable insights for growth.</p>
+      </div>
+    </section>
+
+    <!-- Service Details -->
+    <section class="service-details">
+      <h2 style="text-align: center; color: #0052a3; margin-bottom: 40px;">Our App Development Approach</h2>
+      <div class="details-grid">
+        <div class="detail-item">
+          <h4><i class="fas fa-lightbulb"></i> Ideation & Strategy</h4>
+          <p>We start by understanding your vision, target audience, and business objectives to create a winning strategy.</p>
+        </div>
+        <div class="detail-item">
+          <h4><i class="fas fa-pencil-alt"></i> Design & Prototyping</h4>
+          <p>Beautiful wireframes and interactive prototypes that bring your app concept to life for user testing and validation.</p>
+        </div>
+        <div class="detail-item">
+          <h4><i class="fas fa-code"></i> Development & Testing</h4>
+          <p>Agile development with rigorous testing ensures a bug-free, high-performance app ready for launch.</p>
+        </div>
+        <div class="detail-item">
+          <h4><i class="fas fa-rocket"></i> Launch & Optimization</h4>
+          <p>Smooth app store submission, launch coordination, and post-launch optimization for maximum impact.</p>
+        </div>
+        <div class="detail-item">
+          <h4><i class="fas fa-headset"></i> Support & Growth</h4>
+          <p>Ongoing technical support, monitoring, and strategic updates to drive user growth and engagement.</p>
+        </div>
+        <div class="detail-item">
+          <h4><i class="fas fa-award"></i> Proven Track Record</h4>
+          <p>100+ successful app launches across various industries with high user ratings and retention rates.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <div style="text-align: center; margin: 60px 0;">
+      <h2 style="color: #0052a3; margin-bottom: 20px;">Ready to Launch Your App?</h2>
+      <p style="color: #555555; margin-bottom: 30px; font-size: 1.1rem;">Let's turn your app idea into a successful reality that users love.</p>
+      <a href="contactus.html" class="cta-button">Start Your App</a>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-column">
+        <h4><i class="fas fa-code"></i> Technova</h4>
+        <p>Your trusted IT solutions partner delivering excellence in every project.</p>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-linkedin"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-column">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="website-development.html">Web Development</a></li>
+          <li><a href="app-development.html">App Development</a></li>
+          <li><a href="uiux-design.html">UI/UX Design</a></li>
+          <li><a href="figma.html">Figma Design</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="aboutus.html">About Us</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contactus.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms & Conditions</a></li>
+          <li><a href="#">Cookie Policy</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Technova IT Solutions. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

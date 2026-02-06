@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Free Consultation | Technova IT Solutions</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    .consultation-hero {
+      background: linear-gradient(135deg, #0052a3 0%, #003d7a 100%);
+      color: white;
+      padding: 80px 20px;
+      text-align: center;
+    }
+
+    .consultation-hero h1 {
+      font-size: 3.5rem;
+      margin-bottom: 15px;
+      font-weight: 800;
+      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+    }
+
+    .consultation-hero p {
+      font-size: 1.2rem;
+      opacity: 0.95;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    .consultation-content {
+      max-width: 1100px;
+      margin: 60px auto;
+      padding: 0 30px;
+    }
+
+    .consultation-intro {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+
+    .consultation-intro h2 {
+      font-size: 2.5rem;
+      color: #0052a3;
+      margin-bottom: 20px;
+    }
+
+    .consultation-intro p {
+      font-size: 1.1rem;
+      color: #555555;
+      max-width: 700px;
+      margin: 0 auto;
+      line-height: 1.8;
+    }
+
+    .consultation-form-section {
+      background: #e6f0ff;
+      padding: 50px 40px;
+      border-radius: 15px;
+      max-width: 700px;
+      margin: 0 auto 80px;
+    }
+
+    .consultation-form-section h3 {
+      text-align: center;
+      color: #0052a3;
+      margin-bottom: 30px;
+      font-size: 1.5rem;
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+    }
+
+    .consultation-form label {
+      display: block;
+      margin-bottom: 8px;
+      color: #0052a3;
+      font-weight: 600;
+    }
+
+    .consultation-form input,
+    .consultation-form textarea,
+    .consultation-form select {
+      width: 100%;
+      padding: 12px 15px;
+      border: 2px solid #ddd;
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 0.95rem;
+      transition: all 0.3s ease;
+    }
+
+    .consultation-form input:focus,
+    .consultation-form textarea:focus,
+    .consultation-form select:focus {
+      outline: none;
+      border-color: #0052a3;
+      box-shadow: 0 0 5px rgba(0, 82, 163, 0.3);
+    }
+
+    .consultation-form button {
+      width: 100%;
+      padding: 14px;
+      background: linear-gradient(135deg, #0052a3 0%, #003d7a 100%);
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .consultation-form button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(0, 82, 163, 0.3);
+    }
+
+    .benefits-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+      margin-bottom: 80px;
+    }
+
+    .benefit-card {
+      background: #f8f9fa;
+      padding: 40px;
+      border-radius: 12px;
+      text-align: center;
+      border-top: 4px solid #0052a3;
+      transition: all 0.3s ease;
+    }
+
+    .benefit-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 12px 35px rgba(0, 82, 163, 0.15);
+    }
+
+    .benefit-icon {
+      font-size: 2.5rem;
+      color: #0052a3;
+      margin-bottom: 15px;
+    }
+
+    .benefit-card h3 {
+      color: #0052a3;
+      font-size: 1.3rem;
+      margin-bottom: 15px;
+    }
+
+    .benefit-card p {
+      color: #555555;
+      line-height: 1.8;
+      font-size: 0.95rem;
+    }
+
+    @media (max-width: 768px) {
+      .consultation-hero h1 {
+        font-size: 2.2rem;
+      }
+
+      .consultation-content {
+        padding: 0 15px;
+      }
+
+      .consultation-form-section {
+        padding: 30px 20px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <div class="nav-container">
+      <div class="logo">
+        <i class="fas fa-code"></i>
+        <span>Technova</span>
+      </div>
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="index.html#services" class="nav-link">Services</a>
+        <a href="aboutus.html" class="nav-link">About</a>
+        <a href="team.html" class="nav-link">Team</a>
+        <a href="blog.html" class="nav-link">Blog</a>
+        <a href="contactus.html" class="nav-link cta-nav">Contact</a>
+      </nav>
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="consultation-hero">
+    <h1>Free Consultation</h1>
+    <p>Let's discuss your project and find the perfect solution for your business</p>
+  </section>
+
+  <!-- Consultation Content -->
+  <div class="consultation-content">
+    <!-- Introduction -->
+    <section class="consultation-intro">
+      <h2>Schedule Your Free Consultation Today</h2>
+      <p>Ready to take your digital presence to the next level? Our expert team is here to listen to your ideas and provide personalized recommendations. Fill out the form below and we'll get back to you within 24 hours.</p>
+    </section>
+
+    <!-- Consultation Form -->
+    <div class="consultation-form-section">
+      <h3>Book Your Consultation</h3>
+      <form class="consultation-form">
+        <div class="form-group">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" required>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" name="phone" required>
+        </div>
+
+        <div class="form-group">
+          <label for="company">Company Name</label>
+          <input type="text" id="company" name="company" required>
+        </div>
+
+        <div class="form-group">
+          <label for="service">Service Interested In</label>
+          <select id="service" name="service" required>
+            <option value="">Select a service</option>
+            <option value="web">Web Development</option>
+            <option value="app">App Development</option>
+            <option value="uiux">UI/UX Design</option>
+            <option value="figma">Figma Design</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Tell us about your project</label>
+          <textarea id="message" name="message" rows="4" placeholder="Describe your project, goals, and any specific requirements..." required></textarea>
+        </div>
+
+        <button type="submit">Schedule Consultation</button>
+      </form>
+    </div>
+
+    <!-- Benefits -->
+    <h2 style="text-align: center; color: #0052a3; margin-bottom: 50px; font-size: 2.2rem;">What You'll Get From Our Consultation</h2>
+    <div class="benefits-grid">
+      <div class="benefit-card">
+        <div class="benefit-icon">
+          <i class="fas fa-comments"></i>
+        </div>
+        <h3>Expert Insights</h3>
+        <p>Get personalized recommendations from our experienced team based on your specific needs and goals.</p>
+      </div>
+
+      <div class="benefit-card">
+        <div class="benefit-icon">
+          <i class="fas fa-lightbulb"></i>
+        </div>
+        <h3>Project Strategy</h3>
+        <p>Develop a clear strategy and roadmap for your project with realistic timelines and deliverables.</p>
+      </div>
+
+      <div class="benefit-card">
+        <div class="benefit-icon">
+          <i class="fas fa-calculator"></i>
+        </div>
+        <h3>Cost Estimation</h3>
+        <p>Get an accurate estimate of project costs based on scope, complexity, and your specific requirements.</p>
+      </div>
+
+      <div class="benefit-card">
+        <div class="benefit-icon">
+          <i class="fas fa-check-circle"></i>
+        </div>
+        <h3>Action Plan</h3>
+        <p>Receive a detailed action plan outlining next steps and how to move forward with your project.</p>
+      </div>
+
+      <div class="benefit-card">
+        <div class="benefit-icon">
+          <i class="fas fa-users"></i>
+        </div>
+        <h3>Team Introduction</h3>
+        <p>Meet the team members who will be working on your project and discuss their expertise.</p>
+      </div>
+
+      <div class="benefit-card">
+        <div class="benefit-icon">
+          <i class="fas fa-handshake"></i>
+        </div>
+        <h3>Partnership Discussion</h3>
+        <p>Discuss partnership opportunities and how we can work together to achieve your business goals.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-column">
+        <h4><i class="fas fa-code"></i> Technova</h4>
+        <p>Your trusted IT solutions partner delivering excellence in every project.</p>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-linkedin"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-column">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="website-development.html">Web Development</a></li>
+          <li><a href="app-development.html">App Development</a></li>
+          <li><a href="uiux-design.html">UI/UX Design</a></li>
+          <li><a href="figma.html">Figma Design</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="aboutus.html">About Us</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contactus.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms & Conditions</a></li>
+          <li><a href="#">Cookie Policy</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Technova IT Solutions. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

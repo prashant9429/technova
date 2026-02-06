@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Panel Status</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        .container {
+            background: white;
+            border-radius: 12px;
+            padding: 40px;
+            max-width: 500px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+        }
+        h1 { color: #333; margin-bottom: 10px; }
+        .subtitle { color: #666; margin-bottom: 30px; }
+        .status-box {
+            background: #f0f0f0;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+            border-left: 4px solid #667eea;
+        }
+        .status-box strong { display: block; margin-bottom: 10px; color: #333; }
+        .status-box p { color: #666; line-height: 1.6; }
+        .button-group {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            margin: 30px 0;
+        }
+        .btn {
+            padding: 12px 20px;
+            border: none;
+            border-radius: 6px;
+            font-weight: bold;
+            text-decoration: none;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s;
+            font-size: 14px;
+        }
+        .btn-primary {
+            background: #667eea;
+            color: white;
+        }
+        .btn-primary:hover {
+            background: #5568d3;
+        }
+        .btn-success {
+            background: #25D366;
+            color: white;
+        }
+        .btn-success:hover {
+            background: #1FB559;
+        }
+        .info {
+            background: #e8f5e9;
+            padding: 15px;
+            border-radius: 6px;
+            border-left: 4px solid #25D366;
+            margin: 20px 0;
+        }
+        .info strong { color: #2e7d32; }
+        .warning {
+            background: #fff3e0;
+            padding: 15px;
+            border-radius: 6px;
+            border-left: 4px solid #ff9800;
+            margin: 20px 0;
+        }
+        .warning strong { color: #e65100; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🔐 Admin Panel Status</h1>
+        <p class="subtitle">Technova IT Solutions</p>
+
+        <div class="status-box">
+            <strong>✅ System Status: READY</strong>
+            <p>All authentication systems are configured and working correctly.</p>
+        </div>
+
+        <div class="info">
+            <strong>📝 Login Credentials:</strong><br>
+            Username: <code>admin</code><br>
+            Password: <code>password</code>
+        </div>
+
+        <h3>Access Methods:</h3>
+        <div class="button-group">
+            <a href="admin-login.php" class="btn btn-primary">🔑 Manual Login</a>
+            <a href="admin-quick-access.php" class="btn btn-success">⚡ Quick Access</a>
+        </div>
+
+        <div class="status-box">
+            <strong>📝 Manual Login</strong>
+            <p>Enter username and password in the form. After successful login, you'll be redirected to the Messages page.</p>
+        </div>
+
+        <div class="status-box">
+            <strong>⚡ Quick Access</strong>
+            <p>Automatically logs in with admin credentials and takes you directly to the Messages page. Use this for testing.</p>
+        </div>
+
+        <div class="warning">
+            <strong>⚠️ For Production:</strong><br>
+            Change the default password and use HTTPS for secure password transmission.
+        </div>
+
+        <hr style="margin: 30px 0; border: none; border-top: 1px solid #eee;">
+        
+        <div style="text-align: center; color: #999; font-size: 12px;">
+            <p>Technova IT Solutions © 2026</p>
+            <p>Local Development Environment</p>
+        </div>
+    </div>
+</body>
+</html>

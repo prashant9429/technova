@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meet Our Team | Technova</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+  body {
+    background: #ffffff;
+  }
+
+  .team-section {
+    padding: 100px 20px;
+    text-align: center;
+    background: linear-gradient(135deg, #0052a3, #003d7a);
+    color: #fff;
+  }
+
+  .team-section h2 {
+    font-size: 40px;
+    margin-bottom: 15px;
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.2);
+    font-weight: 800;
+  }
+
+  .team-section p {
+    font-size: 1.1rem;
+    opacity: 0.95;
+    max-width: 600px;
+    margin: 0 auto 60px;
+  }
+
+  .team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 40px;
+    max-width: 1200px;
+    margin: auto;
+  }
+
+  .team-member {
+    background: #fff;
+    border-radius: 24px;
+    padding: 40px 20px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+    box-shadow: 0 5px 20px rgba(0, 82, 163, 0.1);
+    border-top: 4px solid #0052a3;
+  }
+
+  .team-member:hover {
+    transform: translateY(-15px);
+    box-shadow: 0 15px 35px rgba(0, 82, 163, 0.25);
+  }
+
+  .team-member img {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 20px;
+    border: 4px solid #0052a3;
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+
+  .team-member:hover img {
+    transform: scale(1.1);
+    box-shadow: 0 0 25px rgba(0, 82, 163, 0.4);
+  }
+
+  .team-member h3 {
+    margin: 15px 0 5px;
+    font-size: 22px;
+    color: #0052a3;
+    font-weight: 700;
+  }
+
+  .team-member .position {
+    color: #555555;
+    margin-bottom: 15px;
+    font-weight: 500;
+  }
+
+  .team-member p {
+    font-size: 14px;
+    color: #777;
+    line-height: 1.6;
+    margin-bottom: 15px;
+  }
+
+  .social-icons {
+    position: absolute;
+    bottom: -60px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 20px;
+    transition: bottom 0.3s;
+  }
+
+  .team-member:hover .social-icons {
+    bottom: 20px;
+  }
+
+  .social-icons a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    background: #0052a3;
+    color: #fff;
+    border-radius: 50%;
+    text-decoration: none;
+    transition: all 0.3s;
+  }
+
+  .social-icons a:hover {
+    background: #003d7a;
+    transform: translateY(-5px);
+  }
+
+  .team-intro {
+    max-width: 1000px;
+    margin: 0 auto 60px;
+    padding: 60px 40px;
+    text-align: center;
+  }
+
+  .team-intro h2 {
+    color: #0052a3;
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    text-shadow: none;
+  }
+
+  .team-intro p {
+    font-size: 1.1rem;
+    color: #555555;
+    line-height: 1.8;
+  }
+
+  @media (max-width: 768px) {
+    .team-section h2 {
+      font-size: 28px;
+    }
+
+    .team-intro h2 {
+      font-size: 2rem;
+    }
+
+    .team-grid {
+      grid-template-columns: 1fr;
+      gap: 30px;
+    }
+
+    .team-member {
+      padding: 30px 20px;
+    }
+  }
+</style>
+</head>
+
+<body>
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <div class="nav-container">
+      <div class="logo">
+        <i class="fas fa-code"></i>
+        <span>Technova</span>
+      </div>
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="index.html#services" class="nav-link">Services</a>
+        <a href="aboutus.html" class="nav-link">About</a>
+        <a href="team.html" class="nav-link">Team</a>
+        <a href="blog.html" class="nav-link">Blog</a>
+        <a href="contactus.html" class="nav-link cta-nav">Contact</a>
+      </nav>
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Team Header Section -->
+  <section class="team-section">
+    <h2>Meet Our Expert Team</h2>
+    <p>Talented professionals dedicated to delivering innovative solutions</p>
+  </section>
+
+  <!-- Team Intro -->
+  <section class="team-intro">
+    <h2>Our Team</h2>
+    <p>At Technova, we're proud of our diverse team of talented developers, designers, and strategists. Each member brings unique expertise and passion for creating exceptional digital solutions that drive real business results.</p>
+  </section>
+
+  <!-- Team Grid -->
+  <div style="max-width: 1200px; margin: 0 auto; padding: 0 20px 100px;">
+    <div class="team-grid">
+      <div class="team-member">
+        <img src="https://source.unsplash.com/150x150/?man,professional,1" alt="Prashant Rajai">
+        <h3>Prashant Rajai</h3>
+        <p class="position">Lead Developer</p>
+        <p>Expert in full-stack web development and backend solutions</p>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-linkedin"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-github"></i></a>
+        </div>
+      </div>
+
+      <div class="team-member">
+        <img src="https://source.unsplash.com/150x150/?woman,professional,1" alt="Atharv Soni">
+        <h3>Atharv Soni</h3>
+        <p class="position">UI/UX Designer</p>
+        <p>Creative designer specializing in user-centric design solutions</p>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-linkedin"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-dribbble"></i></a>
+        </div>
+      </div>
+
+      <div class="team-member">
+        <img src="https://source.unsplash.com/150x150/?man,professional,2" alt="Vandit Shukla">
+        <h3>Vandit Shukla</h3>
+        <p class="position">Mobile Developer</p>
+        <p>Specialized in cross-platform mobile app development</p>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-linkedin"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-github"></i></a>
+        </div>
+      </div>
+
+      <div class="team-member">
+        <img src="https://source.unsplash.com/150x150/?woman,professional,2" alt="Sahil Pancha">
+        <h3>Sahil Pancha</h3>
+        <p class="position">Project Manager</p>
+        <p>Ensuring projects are delivered on time and exceed expectations</p>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-linkedin"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-envelope"></i></a>
+        </div>
+      </div>
+
+      <div class="team-member">
+        <img src="https://source.unsplash.com/150x150/?man,professional,3" alt="Team Member">
+        <h3>Akshay Sharma</h3>
+        <p class="position">QA Engineer</p>
+        <p>Ensuring quality and reliability in every deliverable</p>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-linkedin"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-github"></i></a>
+        </div>
+      </div>
+
+      <div class="team-member">
+        <img src="https://source.unsplash.com/150x150/?woman,professional,3" alt="Team Member">
+        <h3>Neha Verma</h3>
+        <p class="position">DevOps Engineer</p>
+        <p>Building scalable infrastructure and deployment solutions</p>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-linkedin"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-github"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-column">
+        <h4><i class="fas fa-code"></i> Technova</h4>
+        <p>Your trusted IT solutions partner delivering excellence in every project.</p>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-linkedin"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-column">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="website-development.html">Web Development</a></li>
+          <li><a href="app-development.html">App Development</a></li>
+          <li><a href="uiux-design.html">UI/UX Design</a></li>
+          <li><a href="figma.html">Figma Design</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="aboutus.html">About Us</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contactus.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms & Conditions</a></li>
+          <li><a href="#">Cookie Policy</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Technova IT Solutions. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

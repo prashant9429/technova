@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact Us | Technova IT Solutions</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    /* Contact Page Specific Styles */
+    .contact-page-header {
+      background: linear-gradient(135deg, #0052a3 0%, #003d7a 100%);
+      padding: 80px 20px;
+      text-align: center;
+      color: white;
+      box-shadow: 0 10px 30px rgba(0, 82, 163, 0.3);
+    }
+
+    .contact-page-header h1 {
+      font-size: 3.5rem;
+      font-weight: bold;
+      margin-bottom: 15px;
+      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+    }
+
+    .contact-page-header p {
+      font-size: 1.2rem;
+      opacity: 0.95;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    .breadcrumb {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+      margin-top: 15px;
+      opacity: 0.9;
+    }
+
+    .breadcrumb a {
+      color: white;
+      text-decoration: none;
+      transition: opacity 0.3s;
+    }
+
+    .breadcrumb a:hover {
+      opacity: 0.7;
+    }
+
+    /* Page Content */
+    .contact-page-content {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 60px 20px;
+      background: #ffffff;
+    }
+
+    /* Contact Methods Cards */
+    .contact-methods {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+      margin-bottom: 80px;
+    }
+
+    .method-card {
+      background: #f8f9fa;
+      padding: 40px;
+      border-radius: 15px;
+      text-align: center;
+      box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+      transition: all 0.3s ease;
+      border-left: 4px solid #0052a3;
+    }
+
+    .method-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 15px 40px rgba(0, 82, 163, 0.2);
+    }
+
+    .method-card-icon {
+      width: 80px;
+      height: 80px;
+      background: linear-gradient(135deg, #0052a3 0%, #003d7a 100%);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 25px;
+      font-size: 2rem;
+      color: white;
+      box-shadow: 0 5px 15px rgba(0, 82, 163, 0.3);
+    }
+
+    .method-card h3 {
+      font-size: 1.3rem;
+      color: #0052a3;
+      margin-bottom: 15px;
+      font-weight: 700;
+    }
+
+    .method-card p {
+      color: #555555;
+      line-height: 1.8;
+      font-size: 0.95rem;
+    }
+
+    .method-card a {
+      color: #0052a3;
+      text-decoration: none;
+      font-weight: 600;
+      transition: color 0.3s;
+    }
+
+    .method-card a:hover {
+      color: #003d7a;
+    }
+
+    /* Contact Form Section */
+    .contact-form-section {
+      background: #e6f0ff;
+      padding: 60px 40px;
+      border-radius: 15px;
+      margin-bottom: 60px;
+    }
+
+    .contact-form-section h2 {
+      text-align: center;
+      color: #0052a3;
+      margin-bottom: 40px;
+      font-size: 2rem;
+    }
+
+    .contact-form {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+    }
+
+    .contact-form label {
+      display: block;
+      margin-bottom: 8px;
+      color: #0052a3;
+      font-weight: 600;
+    }
+
+    .contact-form input,
+    .contact-form textarea,
+    .contact-form select {
+      width: 100%;
+      padding: 12px 15px;
+      border: 2px solid #ddd;
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 0.95rem;
+      transition: all 0.3s ease;
+      background-color: white;
+    }
+
+    .contact-form input:focus,
+    .contact-form textarea:focus,
+    .contact-form select:focus {
+      outline: none;
+      border-color: #0052a3;
+      box-shadow: 0 0 5px rgba(0, 82, 163, 0.3);
+    }
+
+    .contact-form input.error,
+    .contact-form textarea.error,
+    .contact-form select.error {
+      border-color: #e74c3c;
+      background-color: #fadbd8;
+    }
+
+    .error-message {
+      color: #e74c3c;
+      font-size: 0.85rem;
+      margin-top: 5px;
+      display: none;
+    }
+
+    .error-message.show {
+      display: block;
+    }
+
+    .success-message {
+      background: #d4edda;
+      border: 1px solid #c3e6cb;
+      color: #155724;
+      padding: 15px;
+      border-radius: 8px;
+      margin-bottom: 20px;
+      display: none;
+    }
+
+    .success-message.show {
+      display: block;
+    }
+
+    .response-message {
+      padding: 15px;
+      border-radius: 8px;
+      margin-top: 15px;
+      display: none;
+    }
+
+    .response-message.success {
+      background: #d4edda;
+      border: 1px solid #c3e6cb;
+      color: #155724;
+      display: block;
+    }
+
+    .response-message.error {
+      background: #f8d7da;
+      border: 1px solid #f5c6cb;
+      color: #721c24;
+      display: block;
+    }
+
+    .loading {
+      display: none;
+      text-align: center;
+      color: #0052a3;
+    }
+
+    .loading.show {
+      display: block;
+    }
+
+    .contact-form button {
+      width: 100%;
+      padding: 14px;
+      background: linear-gradient(135deg, #0052a3 0%, #003d7a 100%);
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .contact-form button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(0, 82, 163, 0.3);
+    }
+
+    .success-message {
+      display: none;
+      color: #27ae60;
+      text-align: center;
+      margin-top: 15px;
+      font-weight: 600;
+    }
+
+    /* FAQ Section */
+    .faq-section {
+      max-width: 800px;
+      margin: 60px auto;
+      padding: 0 20px;
+    }
+
+    .faq-section h2 {
+      text-align: center;
+      color: #0052a3;
+      margin-bottom: 40px;
+      font-size: 2rem;
+    }
+
+    .faq-item {
+      background: white;
+      border: 1px solid #ddd;
+      margin-bottom: 20px;
+      border-radius: 10px;
+      overflow: hidden;
+      transition: box-shadow 0.3s;
+    }
+
+    .faq-item:hover {
+      box-shadow: 0 5px 15px rgba(0, 82, 163, 0.1);
+    }
+
+    .faq-question {
+      padding: 20px;
+      background: #f8f9fa;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-weight: 600;
+      color: #0052a3;
+      transition: background 0.3s;
+    }
+
+    .faq-question:hover {
+      background: #e6f0ff;
+    }
+
+    .faq-answer {
+      padding: 20px;
+      color: #555555;
+      line-height: 1.8;
+      display: none;
+    }
+
+    .faq-item.active .faq-answer {
+      display: block;
+    }
+
+    .faq-icon {
+      transition: transform 0.3s;
+    }
+
+    .faq-item.active .faq-icon {
+      transform: rotate(180deg);
+    }
+
+    @media (max-width: 768px) {
+      .contact-page-header h1 {
+        font-size: 2rem;
+      }
+
+      .contact-form-section,
+      .faq-section {
+        padding: 40px 20px;
+      }
+
+      .method-card {
+        padding: 30px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <div class="nav-container">
+      <div class="logo">
+        <i class="fas fa-code"></i>
+        <span>Technova</span>
+      </div>
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="index.html#services" class="nav-link">Services</a>
+        <a href="aboutus.html" class="nav-link">About</a>
+        <a href="team.html" class="nav-link">Team</a>
+        <a href="blog.html" class="nav-link">Blog</a>
+        <a href="contactus.html" class="nav-link cta-nav">Contact</a>
+      </nav>
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Header Section -->
+  <section class="contact-page-header">
+    <h1>Get in Touch</h1>
+    <p>We're here to help and answer any question you might have</p>
+    <div class="breadcrumb">
+      <a href="index.html">Home</a>
+      <span>/</span>
+      <span>Contact</span>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <section class="contact-page-content">
+    <!-- Contact Methods -->
+    <div class="contact-methods">
+      <div class="method-card">
+        <div class="method-card-icon">
+          <i class="fas fa-envelope"></i>
+        </div>
+        <h3>Email Us</h3>
+        <p>Send us an email and we'll respond as soon as possible</p>
+        <p><a href="mailto:info@technova.com">info@technova.com</a></p>
+      </div>
+
+      <div class="method-card">
+        <div class="method-card-icon">
+          <i class="fas fa-phone"></i>
+        </div>
+        <h3>Call Us</h3>
+        <p>Give us a call during business hours</p>
+        <p><a href="tel:+918735011717">(+91) 8735011717</a></p>
+      </div>
+
+      <div class="method-card">
+        <div class="method-card-icon">
+          <i class="fas fa-map-marker-alt"></i>
+        </div>
+        <h3>Visit Us</h3>
+        <p>Bhavnagar, Gujarat, India</p>
+      </div>
+    </div>
+
+    <!-- Contact Form -->
+    <div class="contact-form-section">
+      <h2>Send us a Message</h2>
+      <form id="contactForm" class="contact-form" method="POST" action="contact.php">
+        <div id="successAlert" class="success-message"></div>
+
+        <div class="form-group">
+          <label for="name">Full Name <span style="color: #e74c3c;">*</span></label>
+          <input type="text" id="name" name="name" required placeholder="Enter your full name">
+          <div id="nameError" class="error-message"></div>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address <span style="color: #e74c3c;">*</span></label>
+          <input type="email" id="email" name="email" required placeholder="Enter your email address">
+          <div id="emailError" class="error-message"></div>
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" name="phone" placeholder="Enter your phone number (optional)">
+          <div id="phoneError" class="error-message"></div>
+        </div>
+
+        <div class="form-group">
+          <label for="service">Service Interested In</label>
+          <select id="service" name="service">
+            <option value="">-- Select a service --</option>
+            <option value="Web Development">Web Development</option>
+            <option value="App Development">App Development</option>
+            <option value="UI/UX Design">UI/UX Design</option>
+            <option value="Figma Design">Figma Design</option>
+            <option value="Consultation">Consultation</option>
+            <option value="Other">Other</option>
+          </select>
+          <div id="serviceError" class="error-message"></div>
+        </div>
+
+        <div class="form-group">
+          <label for="subject">Subject <span style="color: #e74c3c;">*</span></label>
+          <input type="text" id="subject" name="subject" required placeholder="What is your inquiry about?">
+          <div id="subjectError" class="error-message"></div>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Message <span style="color: #e74c3c;">*</span></label>
+          <textarea id="message" name="message" rows="5" required placeholder="Please describe your inquiry in detail..."></textarea>
+          <div id="messageError" class="error-message"></div>
+        </div>
+
+        <div class="form-group" style="display:flex; align-items:flex-start; gap:10px; margin-bottom:20px;">
+          <input type="checkbox" id="terms" name="terms" style="margin-top: 5px; width: auto;">
+          <label for="terms" style="margin:0; font-weight:500; color:#555;">I agree to the <a href="privacy.html" style="color: #0052a3; text-decoration: underline;">privacy policy</a> and terms</label>
+          <div id="termsError" class="error-message" style="width: 100;"></div>
+        </div>
+
+        <div class="loading" id="loading">
+          <i class="fas fa-spinner fa-spin"></i> Sending your message...
+        </div>
+
+        <button type="submit" class="btn-submit" id="submitBtn">Send Message</button>
+        <div id="response" class="response-message"></div>
+      </form>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="faq-section">
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="faq-item">
+      <div class="faq-question">
+        <span>What services do you offer?</span>
+        <i class="fas fa-chevron-down faq-icon"></i>
+      </div>
+      <div class="faq-answer">
+        We offer comprehensive IT solutions including website development, mobile app development, UI/UX design, and Figma design services tailored to your business needs.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question">
+        <span>How long does a typical project take?</span>
+        <i class="fas fa-chevron-down faq-icon"></i>
+      </div>
+      <div class="faq-answer">
+        Project timelines vary based on complexity and scope. A typical website can take 4-8 weeks, while mobile apps may take 2-4 months. We'll provide a detailed timeline during the consultation.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question">
+        <span>Do you provide support after project completion?</span>
+        <i class="fas fa-chevron-down faq-icon"></i>
+      </div>
+      <div class="faq-answer">
+        Yes! We provide comprehensive post-project support including maintenance, updates, and technical assistance. Support packages can be customized based on your requirements.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question">
+        <span>What is your pricing model?</span>
+        <i class="fas fa-chevron-down faq-icon"></i>
+      </div>
+      <div class="faq-answer">
+        We offer flexible pricing models including fixed-price projects, time-and-materials, and retainer-based arrangements. Let's discuss your budget and requirements to find the best fit.
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-column">
+        <h4><i class="fas fa-code"></i> Technova</h4>
+        <p>Your trusted IT solutions partner delivering excellence in every project.</p>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-linkedin"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-column">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="website-development.html">Web Development</a></li>
+          <li><a href="app-development.html">App Development</a></li>
+          <li><a href="uiux-design.html">UI/UX Design</a></li>
+          <li><a href="figma.html">Figma Design</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="aboutus.html">About Us</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contactus.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms & Conditions</a></li>
+          <li><a href="#">Cookie Policy</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Technova IT Solutions. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="form-handler.js"></script>
+  <script src="script.js"></script>
+  <script>
+    // FAQ Toggle
+    const faqItems = document.querySelectorAll('.faq-item');
+    faqItems.forEach(item => {
+      item.querySelector('.faq-question').addEventListener('click', () => {
+        item.classList.toggle('active');
+      });
+    });
+  </script>
+</body>
+</html>

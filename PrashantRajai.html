@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prashant Rajai | Technova</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    .member-hero {
+      background: linear-gradient(135deg, #0052a3 0%, #003d7a 100%);
+      color: white;
+      padding: 80px 20px;
+      text-align: center;
+    }
+
+    .member-hero h1 {
+      font-size: 3rem;
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+
+    .member-content {
+      max-width: 800px;
+      margin: 60px auto;
+      padding: 0 30px;
+    }
+
+    .member-info {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+
+    .member-image {
+      width: 200px;
+      height: 200px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid #0052a3;
+      margin: 0 auto 30px;
+      display: block;
+      box-shadow: 0 5px 20px rgba(0, 82, 163, 0.2);
+    }
+
+    .member-info h2 {
+      color: #0052a3;
+      font-size: 2rem;
+      margin-bottom: 10px;
+    }
+
+    .member-position {
+      color: #555555;
+      font-size: 1.3rem;
+      margin-bottom: 20px;
+      font-weight: 600;
+    }
+
+    .member-bio {
+      color: #555555;
+      line-height: 1.8;
+      font-size: 1rem;
+      margin-bottom: 30px;
+    }
+
+    .social-links-member {
+      display: flex;
+      gap: 15px;
+      justify-content: center;
+    }
+
+    .social-links-member a {
+      width: 50px;
+      height: 50px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #0052a3 0%, #003d7a 100%);
+      color: white;
+      border-radius: 50%;
+      transition: all 0.3s ease;
+    }
+
+    .social-links-member a:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(0, 82, 163, 0.3);
+    }
+
+    .skills-section {
+      background: #e6f0ff;
+      padding: 40px;
+      border-radius: 12px;
+      margin-bottom: 60px;
+    }
+
+    .skills-section h3 {
+      color: #0052a3;
+      margin-bottom: 20px;
+      font-size: 1.3rem;
+    }
+
+    .skill-item {
+      margin-bottom: 15px;
+    }
+
+    .skill-name {
+      color: #0052a3;
+      font-weight: 600;
+      margin-bottom: 5px;
+    }
+
+    .skill-bar {
+      background: white;
+      height: 8px;
+      border-radius: 4px;
+      overflow: hidden;
+    }
+
+    .skill-progress {
+      background: linear-gradient(90deg, #0052a3, #003d7a);
+      height: 100%;
+      border-radius: 4px;
+    }
+
+    @media (max-width: 768px) {
+      .member-hero h1 {
+        font-size: 2rem;
+      }
+
+      .member-image {
+        width: 150px;
+        height: 150px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <div class="nav-container">
+      <div class="logo">
+        <i class="fas fa-code"></i>
+        <span>Technova</span>
+      </div>
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="index.html#services" class="nav-link">Services</a>
+        <a href="aboutus.html" class="nav-link">About</a>
+        <a href="team.html" class="nav-link">Team</a>
+        <a href="blog.html" class="nav-link">Blog</a>
+        <a href="contactus.html" class="nav-link cta-nav">Contact</a>
+      </nav>
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="member-hero">
+    <h1>Prashant Rajai</h1>
+    <p>Lead Developer & Full-Stack Expert</p>
+  </section>
+
+  <!-- Content -->
+  <div class="member-content">
+    <div class="member-info">
+      <img src="https://source.unsplash.com/200x200/?man,professional" alt="Prashant Rajai" class="member-image">
+      <h2>Prashant Rajai</h2>
+      <p class="member-position">Lead Developer</p>
+      <p class="member-bio">With over 8 years of experience in full-stack web development, Prashant is our lead developer and technical architect. He specializes in building scalable backend systems and creating high-performance web applications using modern technologies.</p>
+      
+      <div class="social-links-member">
+        <a href="#"><i class="fab fa-linkedin"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-github"></i></a>
+        <a href="#"><i class="fab fa-envelope"></i></a>
+      </div>
+    </div>
+
+    <div class="skills-section">
+      <h3>Technical Skills</h3>
+      
+      <div class="skill-item">
+        <div class="skill-name">Backend Development (Node.js, Laravel)</div>
+        <div class="skill-bar">
+          <div class="skill-progress" style="width: 95%;"></div>
+        </div>
+      </div>
+
+      <div class="skill-item">
+        <div class="skill-name">Frontend Development (React, Vue.js)</div>
+        <div class="skill-bar">
+          <div class="skill-progress" style="width: 90%;"></div>
+        </div>
+      </div>
+
+      <div class="skill-item">
+        <div class="skill-name">Database Design & Optimization</div>
+        <div class="skill-bar">
+          <div class="skill-progress" style="width: 92%;"></div>
+        </div>
+      </div>
+
+      <div class="skill-item">
+        <div class="skill-name">API Development & Integration</div>
+        <div class="skill-bar">
+          <div class="skill-progress" style="width: 94%;"></div>
+        </div>
+      </div>
+
+      <div class="skill-item">
+        <div class="skill-name">Cloud & DevOps</div>
+        <div class="skill-bar">
+          <div class="skill-progress" style="width: 85%;"></div>
+        </div>
+      </div>
+    </div>
+
+    <div style="background: white; padding: 40px; border-radius: 12px; border-left: 4px solid #0052a3;">
+      <h3 style="color: #0052a3; margin-bottom: 15px;">About Prashant</h3>
+      <p style="color: #555555; line-height: 1.8;">Prashant is passionate about writing clean, efficient code and mentoring junior developers. He has successfully led teams of 10+ developers and delivered enterprise applications for Fortune 500 companies. When not coding, he enjoys contributing to open-source projects and sharing knowledge through technical blogs.</p>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-column">
+        <h4><i class="fas fa-code"></i> Technova</h4>
+        <p>Your trusted IT solutions partner delivering excellence in every project.</p>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-linkedin"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-column">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="website-development.html">Web Development</a></li>
+          <li><a href="app-development.html">App Development</a></li>
+          <li><a href="uiux-design.html">UI/UX Design</a></li>
+          <li><a href="figma.html">Figma Design</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="aboutus.html">About Us</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contactus.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms & Conditions</a></li>
+          <li><a href="#">Cookie Policy</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Technova IT Solutions. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

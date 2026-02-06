@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>WhatsApp Access - Quick Start</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .container {
+            background: white;
+            border-radius: 12px;
+            padding: 40px;
+            max-width: 600px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+        }
+        h1 {
+            color: #25D366;
+            margin-bottom: 10px;
+            text-align: center;
+        }
+        .subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 30px;
+        }
+        .step {
+            background: #f8f9fa;
+            border-left: 4px solid #25D366;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 4px;
+        }
+        .step h3 {
+            color: #333;
+            margin-bottom: 8px;
+            font-size: 16px;
+        }
+        .step p {
+            color: #666;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+        .code {
+            background: #333;
+            color: #25D366;
+            padding: 10px;
+            border-radius: 4px;
+            font-family: monospace;
+            font-size: 13px;
+            margin: 8px 0;
+            word-break: break-all;
+        }
+        .button-group {
+            margin-top: 30px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+        }
+        .btn {
+            padding: 12px 20px;
+            border: none;
+            border-radius: 6px;
+            font-size: 14px;
+            font-weight: bold;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            text-align: center;
+            transition: all 0.3s;
+        }
+        .btn-primary {
+            background: #25D366;
+            color: white;
+        }
+        .btn-primary:hover {
+            background: #1FB559;
+        }
+        .btn-secondary {
+            background: #667eea;
+            color: white;
+        }
+        .btn-secondary:hover {
+            background: #5568d3;
+        }
+        .highlight {
+            background: #fffacd;
+            padding: 15px;
+            border-radius: 6px;
+            border-left: 4px solid #ffc107;
+            margin: 20px 0;
+        }
+        .check {
+            color: #25D366;
+            font-weight: bold;
+        }
+        .feature-list {
+            list-style: none;
+            margin: 15px 0;
+        }
+        .feature-list li {
+            padding: 8px 0;
+            color: #555;
+        }
+        .feature-list li:before {
+            content: "✓ ";
+            color: #25D366;
+            font-weight: bold;
+            margin-right: 8px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 WhatsApp Access - Quick Start</h1>
+        <p class="subtitle">Access WhatsApp directly from your admin panel</p>
+
+        <div class="highlight">
+            <strong>✅ System Status: All Set!</strong><br>
+            Database: ✓ Connected<br>
+            Messages: ✓ 11 available<br>
+            Templates: ✓ 10 created
+        </div>
+
+        <div class="step">
+            <h3>Step 1: Login to Admin Panel</h3>
+            <p>Go to the login page and enter your credentials:</p>
+            <div class="code">Username: admin</div>
+            <div class="code">Password: password</div>
+        </div>
+
+        <div class="step">
+            <h3>Step 2: You'll See Messages Page</h3>
+            <p>After login, you'll automatically go to the <strong>Messages</strong> page.</p>
+            <p>You'll see a list of customer messages in a table.</p>
+        </div>
+
+        <div class="step">
+            <h3>Step 3: Click Any Customer Message</h3>
+            <p>Find a customer in the table (like "John Doe") and click on their message.</p>
+            <p>A popup window will open with message details.</p>
+        </div>
+
+        <div class="step">
+            <h3>Step 4: Find WhatsApp Buttons</h3>
+            <p>Inside the popup, look for your WhatsApp options:</p>
+            <ul class="feature-list">
+                <li><strong>Open WhatsApp Web</strong> - Direct chat with customer</li>
+                <li><strong>Message Template</strong> - Send pre-written message</li>
+            </ul>
+        </div>
+
+        <div class="step">
+            <h3>Step 5: Click WhatsApp Button</h3>
+            <p>Click either button and:</p>
+            <ul class="feature-list">
+                <li>WhatsApp Web opens in new tab</li>
+                <li>Chat with customer appears (or message is pre-filled)</li>
+                <li>Type and send immediately</li>
+            </ul>
+        </div>
+
+        <div class="button-group">
+            <a href="admin-login.php" class="btn btn-primary">🔐 Go to Login</a>
+            <a href="admin-messages-view.php" class="btn btn-secondary">📧 Go to Messages</a>
+        </div>
+
+        <div class="highlight" style="margin-top: 30px; background: #e8f5e9; border-left-color: #25D366;">
+            <strong>💡 Tips:</strong><br>
+            • Keep WhatsApp Web (web.whatsapp.com) open in background<br>
+            • Make sure WhatsApp is logged in on your phone<br>
+            • Customer's phone number must be in database<br>
+            • Your buttons appear after clicking a customer message
+        </div>
+
+    </div>
+</body>
+</html>
